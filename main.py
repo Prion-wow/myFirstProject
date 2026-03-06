@@ -9,7 +9,7 @@ def main():
     print("Hello, World!")
     
     # Simple task: calculate and display the sum of numbers
-    numbers = [1, 2, 3, 4, 5]
+    numbers = [1, 2, 3, 4, 5, 6]
     total = sum(numbers)
     print(f"\nSum of {numbers} = {total}")
     
